@@ -25,12 +25,15 @@ hbase(main):012:0> describe 'scores'
 a. 加入一行数据,行名称为“xiapi”,列族“grad”的列名为”(空字符串)”,值位 1。
 
 hbase(main):012:0> put 'scores', 'xiapi', 'grad:', '1'
+
 hbase(main):012:0> put 'scores', 'xiapi', 'grad:', '2' --修改操作(update)
 
 b. 给“xiapi”这一行的数据的列族“course”添加一列“<china,97>”。
 
 hbase(main):012:0> put 'scores', 'xiapi',  'course:china', '97'
+
 hbase(main):012:0> put 'scores', 'xiapi',  'course:math', '128'
+
 hbase(main):012:0> put 'scores', 'xiapi',  'course:english', '85'
 
 5). get 命令
